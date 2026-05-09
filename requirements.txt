@@ -1,0 +1,6 @@
+crewai
+litellm
+pandas
+plotly
+requests
+python-dotenv
